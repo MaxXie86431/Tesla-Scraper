@@ -1,5 +1,6 @@
 import subprocess
 import json
+import os
 
 curl_command = [
     'curl',
@@ -32,7 +33,8 @@ def curl_scrape():
         
         data = json.loads(result.stdout)
         
-        with open('tesla_inventory.json', 'w') as f:
+        json_path = os.path.join(os.path.dirname(__file__), 'tesla_inventory.json')
+        with open(json_path, 'w') as f:
             json.dump(data, f, indent=2)
         
         print(f"Successfully saved cars to tesla_inventory.json")

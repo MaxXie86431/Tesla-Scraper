@@ -11,7 +11,8 @@ from db import supabase
 def bot_ops():
     curl_scrape()
     
-    with open("tesla_inventory.json", "r") as f:
+    json_path = os.path.join(os.path.dirname(__file__), 'tesla_inventory.json')
+    with open(json_path, "r") as f:
         data = json.load(f)
     
     db_results = database_update(data)

@@ -75,6 +75,7 @@ def database_update(data):
         'price_changes': price_changes
     }
 if __name__ == "__main__":
-    with open("tesla_inventory.json", "r") as f:
+    json_path = os.path.join(os.path.dirname(__file__), 'tesla_inventory.json')
+    with open(json_path, "r") as f:
         data = json.load(f)
     database_update(data)

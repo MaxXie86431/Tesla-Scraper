@@ -1,4 +1,5 @@
 import json
+import os
 
 def parse_car_data(car):
     vin = car.get('VIN', 'N/A')
@@ -184,7 +185,8 @@ def message(data, changes=None):
     full_message = '\n'.join(output)
     return full_message
 if __name__ == "__main__":
-    with open("tesla_inventory.json", "r") as f:
+    json_path = os.path.join(os.path.dirname(__file__), 'tesla_inventory.json')
+    with open(json_path, "r") as f:
         data = json.load(f)
     message = message(data)
     print(message)
