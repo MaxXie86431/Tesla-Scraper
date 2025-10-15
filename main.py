@@ -1,0 +1,43 @@
+import os
+import json
+import time
+import random
+from db import database_update
+from parse import message
+from curl import curl_scrape
+from email_sender import send_email
+from db import supabase
+
+def bot_ops():
+    curl_scrape()
+    
+    with open("tesla_inventory.json", "r") as f:
+        data = json.load(f)
+    
+    db_results = database_update(data)
+    changes = {
+        'sold_vins': db_results['sold_vins'],
+        'added_vins': db_results['added_vins'],
+        'price_changes': db_results['price_changes']
+    }
+    
+    result_message = message(data, changes)
+    send_email(result_message)
+
+if __name__ == "__main__":
+    start_time = time.time()
+    last_run = 0
+    max_runtime = 9 * 60 * 60
+    estimated_run_interval = 3600
+    variance = 300
+    
+    while time.time() - start_time < max_runtime:
+        current_time = time.time()
+        
+        actual_interval = estimated_run_interval + random.uniform(-variance, variance)
+        
+        if current_time - last_run >= actual_interval or last_run == 0:
+            bot_ops()
+            last_run = current_time
+        
+        time.sleep(1)
