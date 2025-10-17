@@ -263,7 +263,7 @@
         }
       ],
       "OptionCodeList": "$MDLX,$MTX13,$PBSB,$WX20,$APBS,$CC02,$SC04,$CPF0,$IBE00,$ST0Y,$TW01",
-      "OptionCodeListDisplayOnly": "$PBSB,$APBS,$CPF0,$ST0Y,$TW01,$MDLX,$MTX13,$WX20,$CC02,$IBE00",
+      "OptionCodeListDisplayOnly": "$MTX13,$WX20,$APBS,$CC02,$IBE00,$ST0Y,$TW01,$MDLX,$PBSB,$CPF0",
       "OptionCodePricing": [
         {
           "code": "$MDLX",
@@ -347,6 +347,35 @@
             "lease"
           ],
           "outcome": "3",
+          "outcome_code": "autopilot",
+          "outcome_description": "used delivery grant",
+          "outcome_id": 16,
+          "outcome_type": "trial",
+          "outcome_unit": "months",
+          "reward_code": "apf2",
+          "reward_type": "buyer",
+          "source": [
+            {
+              "context": "delivery",
+              "history_group_id": 23180,
+              "id": 98639,
+              "is_applied": true,
+              "name": "Used Car Delivery Grant (AB Test)",
+              "version": 2
+            }
+          ]
+        },
+        {
+          "customer_type": [
+            "b2c"
+          ],
+          "expiration_date": null,
+          "finance_type": [
+            "cash",
+            "loan",
+            "lease"
+          ],
+          "outcome": "3",
           "outcome_code": "premium_connectivity",
           "outcome_description": "used delivery grant",
           "outcome_id": 1,
@@ -382,35 +411,6 @@
           "outcome_type": "trial",
           "outcome_unit": "months",
           "reward_code": "sc06",
-          "reward_type": "buyer",
-          "source": [
-            {
-              "context": "delivery",
-              "history_group_id": 23180,
-              "id": 98639,
-              "is_applied": true,
-              "name": "Used Car Delivery Grant (AB Test)",
-              "version": 2
-            }
-          ]
-        },
-        {
-          "customer_type": [
-            "b2c"
-          ],
-          "expiration_date": null,
-          "finance_type": [
-            "cash",
-            "loan",
-            "lease"
-          ],
-          "outcome": "3",
-          "outcome_code": "autopilot",
-          "outcome_description": "used delivery grant",
-          "outcome_id": 16,
-          "outcome_type": "trial",
-          "outcome_unit": "months",
-          "reward_code": "apf2",
           "reward_type": "buyer",
           "source": [
             {
@@ -1665,7 +1665,7 @@
         }
       ],
       "OptionCodeList": "$MDLX,$MTX13,$PBSB,$WX20,$APBS,$CC02,$SC04,$CPF0,$IBE00,$ST1Y,$TW01",
-      "OptionCodeListDisplayOnly": "$MDLX,$MTX13,$APBS,$CC02,$CPF0,$IBE00,$ST1Y,$PBSB,$WX20,$TW01",
+      "OptionCodeListDisplayOnly": "$MTX13,$PBSB,$CC02,$CPF0,$TW01,$MDLX,$WX20,$APBS,$IBE00,$ST1Y",
       "OptionCodePricing": [
         {
           "code": "$MDLX",
@@ -4594,7 +4594,7 @@
         }
       ],
       "OptionCodeList": "$MDLX,$MTX13,$PPSB,$WX00,$APBS,$CC02,$SC04,$CPF0,$ICW00,$ST0Y,$TW01",
-      "OptionCodeListDisplayOnly": "$ICW00,$TW01,$MDLX,$PPSB,$APBS,$CC02,$MTX13,$WX00,$CPF0,$ST0Y",
+      "OptionCodeListDisplayOnly": "$MDLX,$PPSB,$CC02,$ICW00,$MTX13,$WX00,$APBS,$CPF0,$ST0Y,$TW01",
       "OptionCodePricing": [
         {
           "code": "$MDLX",
@@ -10892,7 +10892,7 @@
         }
       ],
       "OptionCodeList": "$MDLX,$MTX14,$PPMR,$WX20,$APBS,$CC02,$SC04,$CPF0,$IWC00,$ST1Y,$TW01",
-      "OptionCodeListDisplayOnly": "$APBS,$CC02,$ST1Y,$TW01,$MDLX,$MTX14,$CPF0,$IWC00,$PPMR,$WX20",
+      "OptionCodeListDisplayOnly": "$MDLX,$MTX14,$CC02,$CPF0,$TW01,$PPMR,$WX20,$APBS,$IWC00,$ST1Y",
       "OptionCodePricing": [
         {
           "code": "$MDLX",
@@ -12977,7 +12977,7 @@
         }
       ],
       "OptionCodeList": "$MDLX,$MTX14,$PBSB,$WX20,$APBS,$CC02,$SC04,$CPF0,$IWC00,$ST1Y,$TW01",
-      "OptionCodeListDisplayOnly": "$CC02,$CPF0,$ST1Y,$TW01,$MTX14,$PBSB,$WX20,$APBS,$MDLX,$IWC00",
+      "OptionCodeListDisplayOnly": "$IWC00,$ST1Y,$MDLX,$MTX14,$CC02,$CPF0,$TW01,$PBSB,$WX20,$APBS",
       "OptionCodePricing": [
         {
           "code": "$MDLX",
@@ -14058,7 +14058,692 @@
         ]
       ],
       "HasMarketingOptions": true
+    },
+    {
+      "InTransit": false,
+      "ADL_OPTS": [
+        "TOW_PACKAGE",
+        "INFOTAINMENT_UPGRADE"
+      ],
+      "AUTOPILOT": [
+        "AUTOPILOT"
+      ],
+      "AcquisitionSubType": "NONE",
+      "ActualRange": 302,
+      "ActualRangeUnit": "mi",
+      "ActualVesselArrivalDate": null,
+      "AlternateCurrency": [],
+      "BATTERY": null,
+      "CABIN_CONFIG": [
+        "SIX"
+      ],
+      "CPORefurbishmentStatus": "Complete",
+      "CashDetails": {
+        "cash": {
+          "inventoryDiscountWithTax": 0,
+          "inventoryPriceWithoutDiscounts": null
+        }
+      },
+      "City": "Rockville",
+      "CompositorViews": {
+        "frontView": "FRONT34",
+        "sideView": "SIDE",
+        "interiorView": "INTERIOR"
+      },
+      "CountryCode": "US",
+      "CountryOfOrigin": "US",
+      "CurrencyCode": "USD",
+      "CurrencyCodes": "USD",
+      "DECOR": [
+        "CARBON"
+      ],
+      "DRIVE": [
+        "DRLH"
+      ],
+      "DamageDisclosure": false,
+      "DamageDisclosureGuids": [],
+      "DamageDisclosureStatus": "PendingReview",
+      "DestinationHandlingFee": 0,
+      "Discount": 0,
+      "DisplayWarranty": false,
+      "ExpectedVesselArrivalDate": null,
+      "FactoryCode": "GF00",
+      "FactoryGatedDate": "2022-02-17T23:30:15.000000",
+      "FinplatDetails": {
+        "AUTO_LOAN:LOAN:CT_PRIVATE": {
+          "calculated": {
+            "inputs": {
+              "cashDownPayment": 2999,
+              "interestRate": 0.0799,
+              "monthlyPayment": 1126,
+              "termLength": 72
+            },
+            "outputs": {
+              "monthlyPayment": 1126,
+              "productID": 358857
+            }
+          }
+        }
+      },
+      "FirstRegistrationDate": "2022-03-05T00:00:00",
+      "FixedAssets": false,
+      "FleetVehicle": false,
+      "FlexibleOptionsData": [
+        {
+          "code": "$APF2",
+          "description": "Full Self-Driving (Supervised)",
+          "group": "AUTOPILOT",
+          "long_name": "Full Self-Driving (Supervised)",
+          "name": "Full Self-Driving (Supervised)",
+          "price": 8000
+        },
+        {
+          "code": "$APPB",
+          "description": "Enhanced Autopilot",
+          "group": "AUTOPILOT",
+          "long_name": "Enhanced Autopilot",
+          "name": "Enhanced Autopilot",
+          "price": 6000
+        },
+        {
+          "code": "$FB01",
+          "description": "3 Years of FSD Subscription, Free Supercharging & Premium Connectivity",
+          "group": "DRIVE_ANYWHERE_PACKAGE",
+          "long_name": "3-Year Full-Self Driving (Supervised), Premium Connectivity and Supercharging",
+          "name": "Drive Anywhere",
+          "price": 5000
+        }
+      ],
+      "HEADLINER": null,
+      "HOVStatus": null,
+      "HasDamagePhotos": false,
+      "INTERIOR": [
+        "BLACK"
+      ],
+      "InspectionDocumentGuid": null,
+      "InventoryPrice": 67000,
+      "IsChargingConnectorIncluded": true,
+      "IsDemo": false,
+      "IsLegacy": false,
+      "IsPreProdWithDisclaimer": false,
+      "Language": "en",
+      "Languages": [
+        "en"
+      ],
+      "LeaseCountries": [],
+      "LexiconDefaultOptions": [
+        {
+          "code": "$SC05",
+          "description": "Free Supercharging",
+          "group": "SUPER_CHARGER",
+          "long_name": "Free Supercharging",
+          "name": "Free Supercharging"
+        },
+        {
+          "code": "$CPF2",
+          "description": "Free Premium Connectivity",
+          "group": "CONNECTIVITY",
+          "long_name": "Free Premium Connectivity",
+          "name": "Free Premium Connectivity"
+        }
+      ],
+      "ListingType": "public",
+      "ListingTypes": "public",
+      "LoanCountries": [
+        "US"
+      ],
+      "LoanDetails": [],
+      "MetroName": "Rockville, MD",
+      "Model": "mx",
+      "Odometer": 32395,
+      "OdometerType": "Miles",
+      "OptionCodeData": [
+        {
+          "acceleration_unit_long": "miles per hour",
+          "acceleration_unit_short": "mph",
+          "acceleration_value": "0-60",
+          "code": "$MTX11",
+          "group": "SPECS_ACCELERATION",
+          "price": 29990,
+          "unit_long": "seconds",
+          "unit_short": "sec",
+          "value": "2.5"
+        },
+        {
+          "code": "$MTX11",
+          "group": "SPECS_TOP_SPEED",
+          "price": 29990,
+          "top_speed_label": "Top Speed",
+          "unit_long": "miles per hour",
+          "unit_short": "mph",
+          "value": "149"
+        },
+        {
+          "code": "$MTX11",
+          "group": "SPECS_RANGE",
+          "price": 29990,
+          "range_label_source": "Range (est.)",
+          "range_source": "EPA est.",
+          "range_source_inventory_new": "est.",
+          "unit_long": "miles",
+          "unit_short": "mi",
+          "value": "333"
+        },
+        {
+          "code": "$MTX11",
+          "group": "SPECS_TOWING",
+          "price": 29990,
+          "unit_long": "Towing capacity",
+          "unit_short": "lbs",
+          "value": "<nil>"
+        },
+        {
+          "code": "$MDLX",
+          "description": "Model X",
+          "group": "MODEL",
+          "long_name": "Model X",
+          "name": "Model X",
+          "price": 70000
+        },
+        {
+          "code": "$MTX11",
+          "description": "Model X Plaid",
+          "group": "TRIM",
+          "long_name": "Model X Plaid",
+          "name": "Plaid",
+          "price": 29990
+        },
+        {
+          "code": "$PBSB",
+          "description": "Solid Black",
+          "group": "PAINT",
+          "long_name": "Solid Black Paint",
+          "name": "Solid Black",
+          "price": 1500
+        },
+        {
+          "code": "$WX00",
+          "description": "20'' Cyberstream Wheels",
+          "group": "WHEELS",
+          "long_name": "20'' Cyberstream Wheels",
+          "name": "20'' Cyberstream Wheels"
+        },
+        {
+          "code": "$APBS",
+          "description": "Autopilot",
+          "group": "AUTOPILOT",
+          "long_name": "Autopilot",
+          "name": "Basic Autopilot"
+        },
+        {
+          "code": "$CC02",
+          "description": "Passenger capacity and spaciousness are balanced by open access between the second and third row. Third row seats fold flat and flush when not in use creating extra cargo space.<br/><br/>Rear air conditioning and heating system included.",
+          "group": "REAR_SEATS",
+          "long_name": "Six Seat Interior",
+          "name": "Six Seat Interior",
+          "price": 6500
+        },
+        {
+          "code": "$SC04",
+          "description": "Pay-as-you-go Supercharging",
+          "group": "SUPER_CHARGER",
+          "long_name": "Pay-as-you-go Supercharging",
+          "name": "Pay-as-you-go Supercharging"
+        },
+        {
+          "code": "$CPF0",
+          "description": "Standard Connectivity",
+          "group": "CONNECTIVITY",
+          "long_name": "Standard Connectivity",
+          "name": "Standard Connectivity"
+        },
+        {
+          "code": "$IBC00",
+          "description": "All Black Premium Interior with Carbon Fiber D\u00e9cor",
+          "group": "INTERIOR_COLORWAY",
+          "long_name": "All Black Premium Interior with Carbon Fiber D\u00e9cor",
+          "name": "All Black Premium Interior with Carbon Fiber D\u00e9cor"
+        },
+        {
+          "code": "$ST1Y",
+          "description": "Yoke Steering",
+          "group": "STEERING_WHEEL",
+          "long_name": "Yoke Steering",
+          "name": "Yoke Steering",
+          "price": 1000
+        },
+        {
+          "code": "$TW01",
+          "description": "Tow Package",
+          "group": "TOW_PACKAGE",
+          "long_name": "Tow Package",
+          "name": "Tow Package"
+        }
+      ],
+      "OptionCodeList": "$MDLX,$MTX11,$PBSB,$WX00,$APBS,$CC02,$SC04,$CPF0,$IBC00,$ST1Y,$TW01",
+      "OptionCodeListDisplayOnly": "$MDLX,$MTX11,$WX00,$IBC00,$PBSB,$APBS,$CC02,$CPF0,$ST1Y,$TW01",
+      "OptionCodePricing": [
+        {
+          "code": "$MDLX",
+          "group": "MODEL",
+          "price": 70000
+        },
+        {
+          "code": "$MTX11",
+          "group": "TRIM",
+          "price": 29990
+        },
+        {
+          "code": "$PBSB",
+          "group": "PAINT",
+          "price": 1500
+        },
+        {
+          "code": "$WX00",
+          "group": "WHEELS",
+          "price": 0
+        },
+        {
+          "code": "$APBS",
+          "group": "AUTOPILOT_PACKAGE",
+          "price": 0
+        },
+        {
+          "code": "$CC02",
+          "group": "REAR_SEATS",
+          "price": 0
+        },
+        {
+          "code": "$SC04",
+          "group": "SUPER_CHARGER",
+          "price": 0
+        },
+        {
+          "code": "$CPF0",
+          "group": "CONNECTIVITY",
+          "price": 0
+        },
+        {
+          "code": "$IBC00",
+          "group": "INTERIOR_COLORWAY",
+          "price": 0
+        },
+        {
+          "code": "$ST1Y",
+          "group": "STEERING_WHEEL",
+          "price": 1000
+        },
+        {
+          "code": "$TW01",
+          "group": "TOW_PACKAGE",
+          "price": 0
+        }
+      ],
+      "OrderFee": {
+        "type": "order_fee",
+        "value": 250
+      },
+      "OriginalDeliveryDate": "2022-03-05T00:00:00",
+      "OriginalInCustomerGarageDate": "2022-03-05T00:00:00",
+      "PAINT": [
+        "BLACK"
+      ],
+      "PreviouslyRegistered": true,
+      "Price": 67000,
+      "PriceAdjustmentUsed": 0,
+      "PurchasePrice": 67000,
+      "ROOF": null,
+      "Rewards": [
+        {
+          "customer_type": [
+            "b2c"
+          ],
+          "expiration_date": null,
+          "finance_type": [
+            "cash",
+            "loan",
+            "lease"
+          ],
+          "outcome": "3",
+          "outcome_code": "autopilot",
+          "outcome_description": "used delivery grant",
+          "outcome_id": 16,
+          "outcome_type": "trial",
+          "outcome_unit": "months",
+          "reward_code": "apf2",
+          "reward_type": "buyer",
+          "source": [
+            {
+              "context": "delivery",
+              "history_group_id": 23180,
+              "id": 98639,
+              "is_applied": true,
+              "name": "Used Car Delivery Grant (AB Test)",
+              "version": 2
+            }
+          ]
+        },
+        {
+          "customer_type": [
+            "b2c"
+          ],
+          "expiration_date": null,
+          "finance_type": [
+            "cash",
+            "loan",
+            "lease"
+          ],
+          "outcome": "3",
+          "outcome_code": "premium_connectivity",
+          "outcome_description": "used delivery grant",
+          "outcome_id": 1,
+          "outcome_type": "trial",
+          "outcome_unit": "months",
+          "reward_code": "cpf1",
+          "reward_type": "buyer",
+          "source": [
+            {
+              "context": "delivery",
+              "history_group_id": 23180,
+              "id": 98639,
+              "is_applied": true,
+              "name": "Used Car Delivery Grant (AB Test)",
+              "version": 2
+            }
+          ]
+        },
+        {
+          "customer_type": [
+            "b2c"
+          ],
+          "expiration_date": null,
+          "finance_type": [
+            "cash",
+            "loan",
+            "lease"
+          ],
+          "outcome": "3",
+          "outcome_code": "supercharging",
+          "outcome_description": "used delivery grant",
+          "outcome_id": 13,
+          "outcome_type": "trial",
+          "outcome_unit": "months",
+          "reward_code": "sc06",
+          "reward_type": "buyer",
+          "source": [
+            {
+              "context": "delivery",
+              "history_group_id": 23180,
+              "id": 98639,
+              "is_applied": true,
+              "name": "Used Car Delivery Grant (AB Test)",
+              "version": 2
+            }
+          ]
+        }
+      ],
+      "STEERING_WHEEL": [
+        "STEERING_YOKE"
+      ],
+      "SalesMetro": "Washington DC",
+      "StateProvince": "MD",
+      "StateProvinceLongName": "MD",
+      "TRIM": [
+        "MXPLAID"
+      ],
+      "TaxScheme": null,
+      "ThirdPartyHistoryUrl": null,
+      "TitleStatus": "USED",
+      "TitleSubtype": [
+        "FIRSTREG"
+      ],
+      "TotalPrice": 67000,
+      "TradeInType": null,
+      "TransportFees": {
+        "exemptVRL": [
+          1135,
+          1138,
+          12645,
+          7831,
+          8162,
+          13873,
+          13874
+        ],
+        "fees": [
+          {
+            "amount": 0,
+            "condition": "used",
+            "query": {
+              "max": 100,
+              "min": 0
+            },
+            "type": "transportation",
+            "units": "miles"
+          },
+          {
+            "amount": 500,
+            "condition": "used",
+            "query": {
+              "max": 500,
+              "min": 100.000001
+            },
+            "type": "transportation",
+            "units": "miles"
+          },
+          {
+            "amount": 1000,
+            "condition": "used",
+            "query": {
+              "max": 1000,
+              "min": 500.000001
+            },
+            "type": "transportation",
+            "units": "miles"
+          },
+          {
+            "amount": 2000,
+            "condition": "used",
+            "query": {
+              "max": 2500,
+              "min": 1000.000001
+            },
+            "type": "transportation",
+            "units": "miles"
+          },
+          {
+            "amount": 2500,
+            "condition": "used",
+            "query": {
+              "max": 1000000,
+              "min": 2500.000001
+            },
+            "type": "transportation",
+            "units": "miles"
+          }
+        ],
+        "metro_fees": [],
+        "trt_to_trt_fees": []
+      },
+      "TrimCode": "$MTX11",
+      "TrimName": "Plaid",
+      "TrimVariantCode": "PLD",
+      "Trt": 3772,
+      "TurnSignalStalk": false,
+      "VIN": "7SAXCBE65NF331649",
+      "VehicleHistory": "CLEAN",
+      "VehiclePhotos": [],
+      "VehicleRegion": "MD",
+      "VehicleSubType": null,
+      "VehicleType": "INVENTORY",
+      "Vrl": 3772,
+      "VrlLocks": [],
+      "VrlName": "Tesla Refurbishmnent Rockville",
+      "WHEELS": [
+        "TWENTY"
+      ],
+      "WarrantyBatteryExpDate": "2030-03-05T00:00:00Z",
+      "WarrantyBatteryIsExpired": false,
+      "WarrantyBatteryMile": 150000,
+      "WarrantyBatteryYear": 8,
+      "WarrantyData": {
+        "UsedVehicleLimitedWarrantyMile": 10000,
+        "UsedVehicleLimitedWarrantyYear": 1,
+        "WarrantyBatteryExpDate": "2030-03-05T00:00:00Z",
+        "WarrantyBatteryIsExpired": false,
+        "WarrantyBatteryMile": 150000,
+        "WarrantyBatteryYear": 8,
+        "WarrantyDriveUnitExpDate": "2030-03-05T00:00:00Z",
+        "WarrantyDriveUnitMile": 150000,
+        "WarrantyDriveUnitYear": 8,
+        "WarrantyMile": 50000,
+        "WarrantyVehicleExpDate": "2026-03-05T00:00:00Z",
+        "WarrantyVehicleIsExpired": false,
+        "WarrantyYear": 4
+      },
+      "WarrantyDriveUnitExpDate": "2030-03-05T00:00:00Z",
+      "WarrantyDriveUnitMile": 150000,
+      "WarrantyDriveUnitYear": 8,
+      "WarrantyMile": 50000,
+      "WarrantyVehicleExpDate": "2026-03-05T00:00:00Z",
+      "WarrantyVehicleIsExpired": false,
+      "WarrantyYear": 4,
+      "Year": 2022,
+      "UsedVehicleLimitedWarrantyMile": 10000,
+      "UsedVehicleLimitedWarrantyYear": 1,
+      "OdometerTypeShort": "mi",
+      "DeliveryDateDisplay": true,
+      "TransportationFee": 1000,
+      "vrlList": [
+        {
+          "vrl": 3772,
+          "lat": 39.094162,
+          "lon": -77.14226,
+          "vrlLocks": []
+        }
+      ],
+      "OptionCodeSpecs": {
+        "C_SPECS": {
+          "code": "C_SPECS",
+          "name": "Specs",
+          "options": [
+            {
+              "code": "SPECS_RANGE",
+              "name": "333 mi",
+              "long_name": "333 miles",
+              "description": "Range (est.)",
+              "lexiconGroup": "SPECS_RANGE"
+            },
+            {
+              "code": "SPECS_TOP_SPEED",
+              "name": "149 mph",
+              "long_name": "149 miles per hour",
+              "description": "Top Speed",
+              "lexiconGroup": "SPECS_TOP_SPEED"
+            },
+            {
+              "code": "SPECS_ACCELERATION",
+              "name": "2.5 sec",
+              "long_name": "2.5 seconds",
+              "description": "0-60 mph",
+              "lexiconGroup": "SPECS_ACCELERATION"
+            }
+          ]
+        },
+        "C_DESIGN": {
+          "code": "C_DESIGN",
+          "name": "Design",
+          "options": []
+        },
+        "C_CALLOUTS": {
+          "code": "C_CALLOUTS",
+          "name": "Callout Features",
+          "options": [
+            {
+              "code": "$APBS",
+              "name": "Autopilot",
+              "long_name": "",
+              "description": "Autopilot",
+              "lexiconGroup": "AUTOPILOT",
+              "group": "AUTOPILOT"
+            }
+          ]
+        },
+        "C_OPTS": {
+          "code": "C_OPTS",
+          "name": "Options",
+          "options": [
+            {
+              "code": "$PBSB",
+              "name": "Solid Black Paint",
+              "long_name": "",
+              "description": "Solid Black",
+              "lexiconGroup": "PAINT"
+            },
+            {
+              "code": "$WX00",
+              "name": "20'' Cyberstream Wheels",
+              "long_name": "",
+              "description": "20'' Cyberstream Wheels",
+              "lexiconGroup": "WHEELS"
+            },
+            {
+              "code": "$IBC00",
+              "name": "All Black Premium Interior with Carbon Fiber D\u00e9cor",
+              "long_name": "",
+              "description": "All Black Premium Interior with Carbon Fiber D\u00e9cor",
+              "lexiconGroup": "INTERIOR_COLORWAY"
+            },
+            {
+              "code": "$CC02",
+              "name": "Six Seat Interior",
+              "long_name": "",
+              "description": "Passenger capacity and spaciousness are balanced by open access between the second and third row. Third row seats fold flat and flush when not in use creating extra cargo space.<br/><br/>Rear air conditioning and heating system included.",
+              "lexiconGroup": "REAR_SEATS"
+            },
+            {
+              "code": "$ST1Y",
+              "name": "Yoke Steering",
+              "long_name": "",
+              "description": "Yoke Steering",
+              "lexiconGroup": "STEERING_WHEEL"
+            },
+            {
+              "code": "$APBS",
+              "name": "Autopilot",
+              "long_name": "",
+              "description": "Autopilot",
+              "lexiconGroup": "AUTOPILOT"
+            },
+            {
+              "code": "$TW01",
+              "name": "Tow Package",
+              "long_name": "",
+              "description": "Tow Package",
+              "lexiconGroup": "TOW_PACKAGE"
+            }
+          ]
+        }
+      },
+      "CompositorViewsCustom": {
+        "isProductWithCustomViews": false,
+        "externalZoom": {
+          "order": 1,
+          "search": 1
+        },
+        "externalCrop": {
+          "order": "1400,850,250,150",
+          "search": "1250,703,340,160"
+        }
+      },
+      "IsRangeStandard": true,
+      "geoPoints": [
+        [
+          "39.094162,-77.14226",
+          3772
+        ]
+      ],
+      "HasMarketingOptions": true
     }
   ],
-  "total_matches_found": "20"
+  "total_matches_found": "21"
 }
