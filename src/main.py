@@ -23,13 +23,17 @@ def bot_ops():
     }
     
     result_message = message(data, changes)
-    send_email(result_message)
+    
+    if changes['sold_vins'] or changes['added_vins'] or changes['price_changes']:
+        send_email(result_message)
+    else:
+        print("No changes detected, skipping email.")
 
 if __name__ == "__main__":
     start_time = time.time()
     last_run = 0
     max_runtime = 9 * 60 * 60
-    estimated_run_interval = 3600
+    estimated_run_interval = 1800
     variance = 300
     
     while time.time() - start_time < max_runtime:
