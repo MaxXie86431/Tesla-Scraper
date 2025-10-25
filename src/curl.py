@@ -3,6 +3,8 @@ import json
 import os
 import shlex
 
+#this method is much faster but is inconsistent and sometimes gets blocked by bot detection
+
 def load_curl_command():
     curl_file_path = os.path.join(os.path.dirname(__file__), 'curl_command.txt')
     try:

@@ -5,11 +5,12 @@ import random
 from db import database_update
 from parse import message
 from curl import curl_scrape
+from scrape import scrape
 from email_sender import send_email
 from db import supabase
 
 def bot_ops():
-    curl_scrape()
+    scrape()
     
     json_path = os.path.join(os.path.dirname(__file__), 'tesla_inventory.json')
     with open(json_path, "r") as f:

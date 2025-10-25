@@ -148,9 +148,9 @@ def message(data, changes=None):
             lines.append(f"Range: N/A")
         
         if car_data["odometer"]:
-            lines.append(f"Odometer: {car_data['odometer']:,} {car_data['odometer_type']}")
+            lines.append(f"Mileage: {car_data['odometer']:,} {car_data['odometer_type']}")
         else:
-            lines.append(f"Odometer: N/A")
+            lines.append(f"Mileage: N/A")
         
         lines.append(f"Exterior Color: {car_data['exterior_color']}")
         lines.append(f"Interior Color: {car_data['interior_color']}")
