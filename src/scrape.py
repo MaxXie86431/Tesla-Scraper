@@ -5,12 +5,24 @@ import json
 import time
 import os
 
+def load_api_url():
+    api_url_path = os.path.join(os.path.dirname(__file__), 'api_url.txt')
+    try:
+        with open(api_url_path, 'r') as f:
+            return f.read().strip()
+    except FileNotFoundError:
+        print(f"Error: api_url.txt not found at {api_url_path}")
+        return None
+    except Exception as e:
+        print(f"Error reading api_url.txt: {e}")
+        return None
+
 def scrape():
     USER_DATA_DIR = os.path.expanduser("~/tesla_chrome_profile")
     os.makedirs(USER_DATA_DIR, exist_ok=True)
 
     options = uc.ChromeOptions()
-    options.add_argument("--headless=new")
+    #options.add_argument("--headless=new")
     options.add_argument("--no-sandbox")
     options.add_argument("--disable-dev-shm-usage")
     options.add_argument("--disable-gpu")
@@ -23,15 +35,17 @@ def scrape():
         "AppleWebKit/537.36 (KHTML, like Gecko) "
         "Chrome/141.0.0.0 Safari/537.36")
     options.add_argument(f"--user-agent={ua}")
-    driver = uc.Chrome(options=options)
-
-    #driver = uc.Chrome()
+    driver = uc.Chrome(version_main=145, options=options)
 
     driver.get("https://www.tesla.com/inventory/used/mx?PaymentType=cash")
     time.sleep(5)
     original_window = driver.current_window_handle
 
-    api_url = "https://www.tesla.com/inventory/api/v4/inventory-results?query=%7B%22query%22%3A%7B%22model%22%3A%22mx%22%2C%22condition%22%3A%22used%22%2C%22options%22%3A%7B%22Year%22%3A%5B2023%2C2024%5D%2C%22PAINT%22%3A%5B%22RED%22%2C%22BLACK%22%2C%22BLUE%22%2C%22SILVER%22%5D%2C%22CABIN_CONFIG%22%3A%5B%22SIX%22%5D%7D%2C%22arrangeby%22%3A%22Price%22%2C%22order%22%3A%22asc%22%2C%22market%22%3A%22US%22%2C%22language%22%3A%22en%22%2C%22super_region%22%3A%22north%20america%22%2C%22PaymentType%22%3A%22cash%22%2C%22paymentRange%22%3A%2229000%2C72000%22%2C%22Odometer%22%3A%225000%2C99000%22%2C%22lng%22%3A-84.3024%2C%22lat%22%3A34.0779%2C%22zip%22%3A%2230009%22%2C%22range%22%3A0%2C%22region%22%3A%22GA%22%7D%2C%22offset%22%3A0%2C%22count%22%3A24%2C%22outsideOffset%22%3A0%2C%22outsideSearch%22%3Afalse%2C%22isFalconDeliverySelectionEnabled%22%3Afalse%2C%22version%22%3Anull%7D"
+    api_url = load_api_url()
+    if not api_url:
+        driver.quit()
+        return None
+    
     driver.switch_to.new_window('tab')
     driver.get(api_url)
     time.sleep(1)

@@ -10,7 +10,8 @@ from email_sender import send_email
 from db import supabase
 
 def bot_ops():
-    scrape()
+    #scrape()
+    curl_scrape()
     
     json_path = os.path.join(os.path.dirname(__file__), 'tesla_inventory.json')
     with open(json_path, "r") as f:
